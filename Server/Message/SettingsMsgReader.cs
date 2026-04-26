@@ -60,6 +60,20 @@ namespace Server.Message
                 msgData.StartingFunds = GameplaySettings.SettingsStore.StartingFunds;
                 msgData.StartingReputation = GameplaySettings.SettingsStore.StartingReputation;
                 msgData.StartingScience = GameplaySettings.SettingsStore.StartingScience;
+                //Resource Sharing
+                msgData.EnableShareKerbals = GameplaySettings.SettingsStore.EnableShareKerbals;
+                msgData.EnableShareFunds = GameplaySettings.SettingsStore.EnableShareFunds;
+                msgData.EnableShareScience = GameplaySettings.SettingsStore.EnableShareScience;
+                msgData.EnableShareReputation = GameplaySettings.SettingsStore.EnableShareReputation;
+                msgData.EnableShareAchievements = GameplaySettings.SettingsStore.EnableShareAchievements;
+                msgData.EnableShareContracts = GameplaySettings.SettingsStore.EnableShareContracts;
+                msgData.WorldFirstsContractsMultiplier = GameplaySettings.SettingsStore.WorldFirstsContractsMultiplier;
+                msgData.EnableShareExperimentalParts = GameplaySettings.SettingsStore.EnableShareExperimentalParts;
+                msgData.EnableSharePurchasedParts = GameplaySettings.SettingsStore.EnableSharePurchasedParts;
+                msgData.EnableShareScienceSubject = GameplaySettings.SettingsStore.EnableShareScienceSubject;
+                msgData.EnableShareStrategy = GameplaySettings.SettingsStore.EnableShareStrategy;
+                msgData.EnableShareTechnology = GameplaySettings.SettingsStore.EnableShareTechnology;
+                msgData.EnableShareUpgradeableFacilities = GameplaySettings.SettingsStore.EnableShareUpgradeableFacilities;
                 //Advanced
                 msgData.ActionGroupsAlways = GameplaySettings.SettingsStore.ActionGroupsAlways;
                 msgData.GKerbalLimits = GameplaySettings.SettingsStore.GKerbalLimits;

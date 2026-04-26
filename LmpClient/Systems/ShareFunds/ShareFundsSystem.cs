@@ -19,6 +19,8 @@ namespace LmpClient.Systems.ShareFunds
 
         protected override GameMode RelevantGameModes => GameMode.Career;
 
+        protected override bool Enabled => SettingsSystem.ServerSettings.EnableShareFunds;
+
         public bool Reverting { get; set; }
 
         public Tuple<Guid, float> CurrentShipCost { get; set; }

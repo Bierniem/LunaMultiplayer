@@ -14,6 +14,8 @@ namespace LmpClient.Systems.SharePurchaseParts
 
         protected override GameMode RelevantGameModes => GameMode.Career;
 
+        protected override bool Enabled => SettingsSystem.ServerSettings.EnableSharePurchasedParts;
+
         protected override void OnEnabled()
         {
             base.OnEnabled();

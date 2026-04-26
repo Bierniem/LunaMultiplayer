@@ -20,6 +20,8 @@ namespace LmpClient.Systems.ShareStrategy
 
         protected override GameMode RelevantGameModes => GameMode.Career;
 
+        protected override bool Enabled => SettingsSystem.ServerSettings.EnableShareStrategy;
+
         protected override void OnEnabled()
         {
             base.OnEnabled();

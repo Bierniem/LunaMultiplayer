@@ -32,6 +32,8 @@ namespace LmpClient.Systems.ShareScienceSubject
 
         protected override GameMode RelevantGameModes => GameMode.Career | GameMode.Science;
 
+        protected override bool Enabled => SettingsSystem.ServerSettings.EnableShareScienceSubject;
+
         public bool Reverting { get; set; }
 
         protected override void OnEnabled()

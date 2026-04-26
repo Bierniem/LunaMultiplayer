@@ -17,6 +17,8 @@ namespace LmpClient.Systems.ShareReputation
 
         protected override GameMode RelevantGameModes => GameMode.Career;
 
+        protected override bool Enabled => SettingsSystem.ServerSettings.EnableShareReputation;
+
         public bool Reverting { get; set; }
 
         protected override void OnEnabled()

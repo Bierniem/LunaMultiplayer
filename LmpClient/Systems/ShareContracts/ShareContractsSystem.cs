@@ -156,6 +156,8 @@ namespace LmpClient.Systems.ShareContracts
 
         protected override GameMode RelevantGameModes => GameMode.Career;
 
+        protected override bool Enabled => SettingsSystem.ServerSettings.EnableShareContracts;
+
         protected override void OnEnabled()
         {
             base.OnEnabled();

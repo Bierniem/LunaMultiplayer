@@ -72,6 +72,46 @@ namespace Server.Settings.Definition
         [XmlComment(Value = "Decline Penalty")]
         public float RepLossDeclined { get; set; }
 
+        // Resource Sharing Options
+        [XmlComment(Value = "Enable Share Kerbals")]
+        public bool EnableShareKerbals { get; set; }
+
+        [XmlComment(Value = "Enable Share Funds")]
+        public bool EnableShareFunds { get; set; }
+
+        [XmlComment(Value = "Enable Share Science")]
+        public bool EnableShareScience { get; set; }
+
+        [XmlComment(Value = "Enable Share Reputation")]
+        public bool EnableShareReputation { get; set; }
+
+        [XmlComment(Value = "Enable Share Achievements")]
+        public bool EnableShareAchievements { get; set; }
+
+        [XmlComment(Value = "Enable Share Contracts")]
+        public bool EnableShareContracts { get; set; }
+
+        [XmlComment(Value = "World Firsts Contracts Multiplier")] // This name is not clear... I want this to be the setting to reduce the rewards for world firsts contracts ie. player 1 completes orbit world firsts and receives full rewards, player 2 completes orbit world firsts and receivers rewards * multiplier. This will be potentially funky with different player times
+        public float WorldFirstsContractsMultiplier { get; set; }
+
+        [XmlComment(Value = "Enable Share Experimental Parts")]
+        public bool EnableShareExperimentalParts { get; set; }
+
+        [XmlComment(Value = "Enable Share Purchased Parts")]
+        public bool EnableSharePurchasedParts { get; set; }
+
+        [XmlComment(Value = "Enable Share Science Subject")]
+        public bool EnableShareScienceSubject { get; set; }
+        
+        [XmlComment(Value = "Enable Share Strategy")]
+        public bool EnableShareStrategy { get; set; }
+
+        [XmlComment(Value = "Enable Share Technology")]
+        public bool EnableShareTechnology { get; set; }
+
+        [XmlComment(Value = "Enable Share Upgradeable Facilities")]
+        public bool EnableShareUpgradeableFacilities  { get; set; }
+
         // Advanced Options
 
         [XmlComment(Value = "Enable Kerbal Experience")]

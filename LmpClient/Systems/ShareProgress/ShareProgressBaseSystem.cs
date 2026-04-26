@@ -20,12 +20,13 @@ namespace LmpClient.Systems.ShareProgress
 
         protected bool CurrentGameModeIsRelevant => (SettingsSystem.ServerSettings.GameMode & RelevantGameModes) != 0;
 
+        protected bool Enabled { get; }
+
         protected override void OnEnabled()
         {
             base.OnEnabled();
 
-            if (!CurrentGameModeIsRelevant) return;
-
+            if (!(CurrentGameModeIsRelevant & Enabled)) return;
             IgnoreEvents = false;
             _actionQueue = new Queue<Action>();
 

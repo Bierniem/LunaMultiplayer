@@ -71,6 +71,22 @@ namespace LmpClient.Systems.SettingsSys
                         StartingReputation = msgData.StartingReputation,
                         StartingScience = msgData.StartingScience
                     },
+                    ShareResources =
+                    {
+                        EnableShareKerbals = msgData.EnableShareKerbals,
+                        EnableShareFunds = msgData.EnableShareFunds,
+                        EnableShareScience = msgData.EnableShareScience,
+                        EnableShareReputation = msgData.EnableShareReputation,
+                        EnableShareAchievements = msgData.EnableShareAchievements,
+                        EnableShareContracts = msgData.EnableShareContracts,
+                        WorldFirstsContractsMultiplier = msgData.WorldFirstsContractsMultiplier,
+                        EnableShareExperimentalParts = msgData.EnableShareExperimentalParts,
+                        EnableSharePurchasedParts = msgData.EnableSharePurchasedParts,
+                        EnableShareScienceSubject = msgData.EnableShareScienceSubject,
+                        EnableShareStrategy = msgData.EnableShareStrategy,
+                        EnableShareTechnology = msgData.EnableShareTechnology,
+                        EnableShareUpgradeableFacilities = msgData.EnableShareUpgradeableFacilities
+                    },
                     Flight =
                     {
                         CanRestart = msgData.CanRevert,

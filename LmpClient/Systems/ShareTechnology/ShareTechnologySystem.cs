@@ -13,6 +13,8 @@ namespace LmpClient.Systems.ShareTechnology
 
         protected override GameMode RelevantGameModes => GameMode.Career | GameMode.Science;
 
+        protected override bool Enabled => SettingsSystem.ServerSettings.EnableShareTechnology;
+
         protected override void OnEnabled()
         {
             base.OnEnabled();

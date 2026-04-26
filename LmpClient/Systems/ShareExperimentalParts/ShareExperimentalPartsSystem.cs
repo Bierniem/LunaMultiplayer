@@ -15,6 +15,8 @@ namespace LmpClient.Systems.ShareExperimentalParts
 
         protected override GameMode RelevantGameModes => GameMode.Career;
 
+        protected override bool Enabled => SettingsSystem.ServerSettings.EnableShareExperimentalParts;
+
         protected override void OnEnabled()
         {
             base.OnEnabled();

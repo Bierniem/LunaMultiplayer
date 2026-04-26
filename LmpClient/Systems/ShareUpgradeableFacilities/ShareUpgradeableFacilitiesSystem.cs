@@ -14,6 +14,8 @@ namespace LmpClient.Systems.ShareUpgradeableFacilities
 
         protected override GameMode RelevantGameModes => GameMode.Career;
 
+        protected override bool Enabled => SettingsSystem.ServerSettings.EnableShareUpgradeableFacilities;
+
         protected override void OnEnabled()
         {
             base.OnEnabled();
