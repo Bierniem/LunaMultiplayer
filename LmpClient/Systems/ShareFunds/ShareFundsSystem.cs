@@ -1,5 +1,6 @@
 ﻿using LmpClient.Events;
 using LmpClient.Systems.ShareProgress;
+using LmpClient.Systems.SettingsSys;
 using LmpCommon.Enums;
 using System;
 using Guid = System.Guid;

@@ -20,7 +20,7 @@ namespace LmpClient.Systems.ShareProgress
 
         protected bool CurrentGameModeIsRelevant => (SettingsSystem.ServerSettings.GameMode & RelevantGameModes) != 0;
 
-        protected bool Enabled { get; }
+        protected abstract bool Enabled { get; }
 
         protected override void OnEnabled()
         {

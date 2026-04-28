@@ -3,6 +3,7 @@ using LmpClient.Events;
 using LmpClient.Systems.Lock;
 using LmpClient.Systems.Scenario;
 using LmpClient.Systems.ShareProgress;
+using LmpClient.Systems.SettingsSys;
 using LmpCommon.Enums;
 using System;
 using System.Collections;

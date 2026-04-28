@@ -32,6 +32,7 @@ namespace LmpClient.Systems.VesselUpdateSys
         public int Stage;
         public float[] Com = new float[3];
 
+        public string BodyName;
         #endregion
 
         public void ProcessVesselUpdate()

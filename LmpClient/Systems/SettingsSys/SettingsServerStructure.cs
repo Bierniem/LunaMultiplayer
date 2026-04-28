@@ -27,5 +27,18 @@ namespace LmpClient.Systems.SettingsSys
         public int MaxScreenshotHeight { get; set; }
         public int MinCraftLibraryRequestIntervalMs { get; set; }
         public bool PrintMotdInChat { get; set; }
+        public bool EnableShareKerbals { get; set; }
+        public bool EnableShareFunds { get; set; }
+        public bool EnableShareScience { get; set; }
+        public bool EnableShareReputation { get; set; }
+        public bool EnableShareAchievements { get; set; }
+        public bool EnableShareContracts { get; set; }
+        public float WorldFirstsContractsMultiplier { get; set; } = 100f;
+        public bool EnableShareExperimentalParts { get; set; }
+        public bool EnableSharePurchasedParts { get; set; }
+        public bool EnableShareScienceSubject { get; set; }
+        public bool EnableShareStrategy { get; set; }
+        public bool EnableShareTechnology { get; set; }
+        public bool EnableShareUpgradeableFacilities { get; set; }
     }
 }
